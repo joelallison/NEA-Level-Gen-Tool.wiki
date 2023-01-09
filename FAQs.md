@@ -1,2 +1,2 @@
-## Are you aware that your commit messages are 85% terrible?
+# Are you aware that your commit messages are 85% terrible?
 Yes. (This is a solo-developed project, and all code [that needs to be] will eventually be commented for better understanding for anybody who wants to look at the code)
